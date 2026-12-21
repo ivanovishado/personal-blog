@@ -14,7 +14,7 @@
     "@astrojs/rss": "4.0.20",
     "@astrojs/sitemap": "3.7.8",
     "@tailwindcss/vite": "4.3.5",
-    "astro": "7.5.1",
+    "astro": "7.5.2",
     "reading-time": "1.5.0",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5"
