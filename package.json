@@ -10,11 +10,11 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@astrojs/mdx": "8.2.0",
+    "@astrojs/mdx": "8.2.1",
     "@astrojs/rss": "4.0.20",
     "@astrojs/sitemap": "3.7.8",
     "@tailwindcss/vite": "4.3.5",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "reading-time": "1.5.0",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5"
